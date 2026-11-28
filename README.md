@@ -6,6 +6,9 @@ Nidhal Mghirbi and Seth Douglas
 
 arXiv: [arXiv:2611.04599](https://arxiv.org/abs/2611.04599)
 
+Version 1.0.4 (28 November 2026) adds one citation to Section 10: the path count showing that Ollivier's form of
+Gromov's graphical small cancellation theorem does not apply to these graphs also appears in Esperet and Giocanti
+(Discrete Math. 347 (2024), 113842; arXiv:2306.03474, Section 5); no mathematical statement changes.
 Version 1.0.3 (1 November 2026; [doi:10.5281/zenodo.23873781](https://doi.org/10.5281/zenodo.23873781)) records an independent rebuild and kernel replay of the Lean formalization, attaches the
 PDF to the Zenodo record, moves the licence texts to `LICENSES/`, cites Miah's follow-up preprint and makes two
 wording changes in the paper (the scope of Kaplansky's Problem 6, and the universe of the fields in the Lean statement);

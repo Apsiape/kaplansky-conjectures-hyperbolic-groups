@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Please cite the paper; this repository supplies its LaTeX source, the scripts of its verification package and the Lean formalization of its Main Theorem."
 type: software
 title: "Kaplansky's conjectures fail for torsion-free hyperbolic groups in positive characteristic"
-version: 1.0.3
-date-released: "2026-11-01"
+version: 1.0.4
+date-released: "2026-11-28"
 doi: 10.5281/zenodo.23374263
 identifiers:
   - type: doi
@@ -116,7 +116,7 @@ preferred-citation:
     - family-names: Douglas
       given-names: Seth
   year: 2026
-  version: 1.0.3
+  version: 1.0.4
   doi: 10.5281/zenodo.23374263
   url: "https://doi.org/10.5281/zenodo.23374263"
   notes: "Preprint. The paper is licensed CC BY 4.0 and the scripts MIT or Apache 2.0; see RIGHTS.md."
